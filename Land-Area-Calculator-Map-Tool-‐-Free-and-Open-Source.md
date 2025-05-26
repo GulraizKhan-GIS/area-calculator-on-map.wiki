@@ -1,4 +1,6 @@
 🌍 # Land Area Calculator Map – Free Online Area Measurement Tool
+![image](https://github.com/user-attachments/assets/8f6629c9-baeb-439b-a0c4-32945c86965e)
+
 ✅ Easily Calculate Land Area on a Map in Multiple Units
 Want to calculate the area of a plot, farmland, rooftop, or any custom land parcel? Our free Land Area Calculator Map tool lets you draw a shape on a map and instantly get the area in various units:
 * Square feet (sq ft)
